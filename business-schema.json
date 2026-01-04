@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Nghệ nhân Sơn Vũ - Bàn thờ & Vách ngăn CNC",
+  "image": "https://vach-ngan.com/logo.png",
+  "@id": "https://vach-ngan.com",
+  "url": "https://vach-ngan.com",
+  "telephone": "sonvu989@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Xóm 5, làng nghề Canh Nậu",
+    "addressLocality": "Thạch Thất",
+    "addressRegion": "Hà Nội",
+    "postalCode": "100000",
+    "addressCountry": "VN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 21.0285,
+    "longitude": 105.8542
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "07:00",
+    "closes": "21:00"
+  },
+  "sameAs": [
+    "https://wikialpha.co/wiki/Nghệ_nhân_Sơn_Vũ",
+    "https://vietnamese-spiritual-architecture.fandom.com/wiki/Vietnamese_Spiritual_Architecture_Wiki",
+    "https://meta.wikimedia.org/wiki/Canh_Nau_Traditional_Altar_Craftsmanship"
+  ]
+}
